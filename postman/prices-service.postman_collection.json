@@ -1,0 +1,210 @@
+{
+  "info": {
+    "name": "Prices service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Test 1 - 10:00 on day 14",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/brands/1/products/35455/price?applicationDate=2020-06-14T10:00:00",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "brands",
+            "1",
+            "products",
+            "35455",
+            "price"
+          ],
+          "query": [
+            {
+              "key": "applicationDate",
+              "value": "2020-06-14T10:00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Test 2 - 16:00 on day 14",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/brands/1/products/35455/price?applicationDate=2020-06-14T16:00:00",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "brands",
+            "1",
+            "products",
+            "35455",
+            "price"
+          ],
+          "query": [
+            {
+              "key": "applicationDate",
+              "value": "2020-06-14T16:00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Test 3 - 21:00 on day 14",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/brands/1/products/35455/price?applicationDate=2020-06-14T21:00:00",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "brands",
+            "1",
+            "products",
+            "35455",
+            "price"
+          ],
+          "query": [
+            {
+              "key": "applicationDate",
+              "value": "2020-06-14T21:00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Test 4 - 10:00 on day 15",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/brands/1/products/35455/price?applicationDate=2020-06-15T10:00:00",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "brands",
+            "1",
+            "products",
+            "35455",
+            "price"
+          ],
+          "query": [
+            {
+              "key": "applicationDate",
+              "value": "2020-06-15T10:00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Test 5 - 21:00 on day 16",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/brands/1/products/35455/price?applicationDate=2020-06-16T21:00:00",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "brands",
+            "1",
+            "products",
+            "35455",
+            "price"
+          ],
+          "query": [
+            {
+              "key": "applicationDate",
+              "value": "2020-06-16T21:00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Not found - no price for date (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/brands/1/products/35455/price?applicationDate=2019-01-01T00:00:00",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "brands",
+            "1",
+            "products",
+            "35455",
+            "price"
+          ],
+          "query": [
+            {
+              "key": "applicationDate",
+              "value": "2019-01-01T00:00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bad request - malformed date (400)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/brands/1/products/35455/price?applicationDate=14-06-2020",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "brands",
+            "1",
+            "products",
+            "35455",
+            "price"
+          ],
+          "query": [
+            {
+              "key": "applicationDate",
+              "value": "14-06-2020"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
